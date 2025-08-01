@@ -29,6 +29,14 @@ class LoginController extends Controller
             'email' => 'The provided credentials do not match our records.',
         ])->onlyInput('email');
     }
+    public function logout(Request $request)
+    {
+        Auth::logout();
+        $request->session()->invalidate(); // Invalidates the user's session
+
+        $request->session()->regenerateToken();
+        return redirect('/login');
+    }
     public function create()
     {
         //
