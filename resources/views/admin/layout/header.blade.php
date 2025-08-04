@@ -340,12 +340,11 @@
                     </li>
 
                     <li class="nav-item ">
-                        <a data-toggle="collapse" href="#sidebarLayouts">
-
+                        <a data-toggle="collapse" href="#gallery">
                             <p>Gallery Management</p>
                             <span class="caret"></span>
                         </a>
-                        <div class="collapse" id="sidebarLayouts">
+                        <div class="collapse" id="gallery">
                             <ul class="nav nav-collapse">
                                 <li>
                                     <a href="/gallery-add">
@@ -362,12 +361,12 @@
                         </div>
                     </li>
                     <li class="nav-item">
-                        <a data-toggle="collapse" href="#forms">
+                        <a data-toggle="collapse" href="#service">
 
                             <p>Service Management</p>
                             <span class="caret"></span>
                         </a>
-                        <div class="collapse" id="forms">
+                        <div class="collapse" id="service">
                             <ul class="nav nav-collapse">
                                 <li>
                                     <a href="/service-add">
@@ -383,12 +382,12 @@
                         </div>
                     </li>
                     <li class="nav-item">
-                        <a data-toggle="collapse" href="#tables">
+                        <a data-toggle="collapse" href="#event">
 
                             <p>Event Management</p>
                             <span class="caret"></span>
                         </a>
-                        <div class="collapse" id="tables">
+                        <div class="collapse" id="event">
                             <ul class="nav nav-collapse">
                                 <li>
                                     <a href="/event-add">
@@ -444,11 +443,11 @@
                         </div>
                     </li>
                     <li class="nav-item">
-                        <a data-toggle="collapse" href="#charts">
+                        <a data-toggle="collapse" href="#about">
                             <p>About-us Management</p>
                             <span class="caret"></span>
                         </a>
-                        <div class="collapse" id="charts">
+                        <div class="collapse" id="about">
                             <ul class="nav nav-collapse">
                                 <li>
                                     <a href="/about-add">
@@ -503,6 +502,26 @@
                             </ul>
                         </div>
                     </li>
+                    {{-- <li class="nav-item">
+                        <a data-toggle="collapse" href="#aarti">
+                            <p>Live Aarti Management</p>
+                            <span class="caret"></span>
+                        </a>
+                        <div class="collapse" id="aarti">
+                            <ul class="nav nav-collapse">
+                                <li>
+                                    <a href="/info-add">
+                                        <span class="sub-item">Add Aarti</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="/info-list">
+                                        <span class="sub-item">List Aarti</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </li> --}}
                 </ul>
             </div>
         </div>
