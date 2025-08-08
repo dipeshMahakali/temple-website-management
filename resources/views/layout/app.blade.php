@@ -45,9 +45,37 @@
                     $(".subbanner").css("background-repeat", "no-repeat");
                 }
             });
+            // Ensure the function runs after the entire page, including the iframe, has loaded.
+            window.addEventListener('load', hideSpecificTranslateIframe);
         });
 
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({ pageLanguage: 'en' }, 'google_translate_element');
+            var $googleDiv = $("#google_translate_element .skiptranslate"); // Targeting the wrapper div
+            var $googleDivChild = $("#google_translate_element .skiptranslate div"); // Targeting a specific child div
+            $googleDivChild.next().remove(); // Remove the element that follows the specific child div
+            $googleDiv.contents().filter(function () {
+                return this.nodeType === 3 && $.trim(this.nodeValue) !== '';
+            }).remove(); // Remove any text nodes directly within the wrapper div that are not whitespace
+
+        }
+        function hideSpecificTranslateIframe() {
+            // Get all elements that have the 'skiptranslate' class
+            const elementsToHide = document.querySelectorAll('.skiptranslate');
+
+            // Loop through each found element and set its display to 'none'
+            elementsToHide.forEach(element => {
+                element.style.display = 'none';
+            });
+
+            // Additionally, ensure the body's top margin is reset if Google Translate added one
+            document.body.style.top = '0px';
+        }
+
+
     </script>
+    <script type="text/javascript"
+        src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 
 </html>

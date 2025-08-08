@@ -4,10 +4,18 @@
         <div id="sticky-header" class="header-upper">
             <div class="container">
                 <div class="clearfix">
-                    <div class="col-md-4 pull-left logo-box">
+                    <div class="col-md-4 pull-left logo-box" style="
+                                    display: flex;
+                                    justify-content: center;
+                                    align-items: center;
+                                    position: relative;
+                                    gap: 2rem;
+                                ">
+
+                        <div id="google_translate_element">Language Translate</div>
                         <div class="logo"><a href="/" style='color:#de8d38'><img
                                     src="{{asset('client/images/ayodhyaLogo.png')}}" alt="" height="100px" width="100px"
-                                    title=""> Ayodhya</a></div>
+                                    title=""></a></div>
                     </div>
                     <div class="col-md-8 nav-outer clearfix">
 
@@ -24,6 +32,7 @@
                                 </button>
                             </div>
                             <div class="navbar-collapse collapse scroll-nav clearfix" id="navbarSupportedContent">
+
                                 <ul class="navigation clearfix">
                                     <li class="@if(request()->is('/')) current @endif">
                                         <a href="/">Home</a>

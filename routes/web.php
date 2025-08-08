@@ -103,7 +103,7 @@ Route::get('/event', function () {
     return view(view: 'pages.events');
 });
 Route::get('/event-details', function () {
-    return view(view: 'pages.eventdetails');
+    return view(view: 'pages.blogs');
 });
 Route::get('/gallery', function () {
     return view(view: 'pages.gallery');
